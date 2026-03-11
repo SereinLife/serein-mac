@@ -1,0 +1,15 @@
+{
+  "originHash" : "9f312e4c81bf061aca009d7ae61be17050061ac1608111dc2434b03477ed744a",
+  "pins" : [
+    {
+      "identity" : "serein",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SereinLife/Serein.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "3c0d90e46fe899bbeacc67adf841c9bbe333369b"
+      }
+    }
+  ],
+  "version" : 3
+}
